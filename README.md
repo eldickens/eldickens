@@ -31,3 +31,7 @@ What I'm working on
 - Kaggle Learn: Pandas
 - SQL via Mode Analytics tutorial
 - Machine learning fundamentals (scikit-learn)
+
+## Connect
+- LinkedIn : https://www.linkedin.com/in/elenadickens/
+- Email : elena.dickens@outlook.com
